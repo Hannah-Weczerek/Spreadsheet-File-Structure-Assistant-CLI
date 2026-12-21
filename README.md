@@ -9,3 +9,4 @@ Version 1.3.0 will ship with a localization option. You will be able to select f
 
 # NOTICE
 Development for this tool will be moved to a GUI version after version 1.3.0. Please note that this tool will not be guaranteed updates thereafter.
+The new tool will be found in a repo of the same name, minus the CLI tag at the end.
