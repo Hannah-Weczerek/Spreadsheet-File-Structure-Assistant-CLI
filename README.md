@@ -6,3 +6,6 @@ Ein Tool zum automatisierten Auslesen von Spreadsheets, z.B. .xlsx .odt und co. 
 
 # Planned for version 1.3.0
 Version 1.3.0 will ship with a localization option. You will be able to select from German, English and French for this initial release.
+
+# NOTICE
+Development for this tool will be moved to a GUI version after version 1.3.0. Please note that this tool will not be guaranteed updates thereafter.
